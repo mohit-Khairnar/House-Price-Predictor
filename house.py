@@ -5,7 +5,7 @@ from sklearn.linear_model import LinearRegression
 from sklearn.preprocessing import LabelEncoder
 
 
-dataset=pd.read_csv("C:/Users/mohit_zswpgpr/OneDrive/Desktop/Mini Desk/house_data.csv")
+dataset=pd.read_csv("house_data.csv")
 
 print(dataset)
 
